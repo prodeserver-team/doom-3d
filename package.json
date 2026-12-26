@@ -1,0 +1,16 @@
+{
+  "name": "doom-3d",
+  "version": "0.1.0",
+  "description": "Un jeu 3D inspiré de Doom",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "keywords": ["doom", "fps", "3d", "three.js", "game"],
+  "author": "prodeserver-team",
+  "license": "MIT",
+  "dependencies": {
+    "three": "^0.160.0"
+  }
+}
